@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="50%" stop-color="#2563eb" />
+      <stop offset="100%" stop-color="#0284c7" />
+    </linearGradient>
+    <linearGradient id="glowEffect" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0.2" />
+    </linearGradient>
+    <linearGradient id="faceGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+    <linearGradient id="suitGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#0284c7" flood-opacity="0.35" />
+    </filter>
+  </defs>
+
+  <!-- Circular background halo with glow -->
+  <circle cx="200" cy="200" r="185" fill="url(#bgGradient)" opacity="0.12" filter="url(#softShadow)" />
+  <circle cx="200" cy="200" r="170" fill="url(#bgGradient)" opacity="0.2" />
+  <circle cx="200" cy="200" r="155" fill="#0f172a" />
+  
+  <!-- Subtle decorative grid lines -->
+  <path d="M 80 200 H 320 M 200 80 V 320" stroke="#38bdf8" stroke-width="1" stroke-dasharray="4 4" opacity="0.2" />
+
+  <!-- Developer Silhouette / Illustration -->
+  <g transform="translate(0, 10)">
+    <!-- Shoulders & Suit -->
+    <path d="M 100 355 C 100 280, 150 250, 200 250 C 250 250, 300 280, 300 355 Z" fill="url(#suitGrad)" stroke="#38bdf8" stroke-width="2" />
+    <!-- Shirt Collar / Tie -->
+    <path d="M 180 250 L 200 300 L 220 250 Z" fill="#ffffff" />
+    <path d="M 195 260 L 200 320 L 205 260 Z" fill="#2563eb" />
+    <!-- Neck -->
+    <rect x="185" y="215" width="30" height="40" rx="5" fill="#e0a96d" />
+    <!-- Head -->
+    <ellipse cx="200" cy="175" rx="55" ry="65" fill="#f3c299" />
+    <!-- Hair -->
+    <path d="M 142 165 C 140 120, 170 100, 200 100 C 235 100, 260 120, 258 165 C 250 145, 230 135, 200 135 C 170 135, 150 145, 142 165 Z" fill="#1e293b" />
+    <!-- Glasses -->
+    <rect x="160" y="160" width="32" height="24" rx="6" fill="none" stroke="#2563eb" stroke-width="4" />
+    <rect x="208" y="160" width="32" height="24" rx="6" fill="none" stroke="#2563eb" stroke-width="4" />
+    <line x1="192" y1="172" x2="208" y2="172" stroke="#2563eb" stroke-width="4" />
+    <!-- Smile -->
+    <path d="M 188 208 Q 200 218 212 208" stroke="#78350f" stroke-width="3" stroke-linecap="round" fill="none" />
+  </g>
+
+  <!-- Orbiting Tech Elements / Code icons -->
+  <g>
+    <!-- Code pill top left -->
+    <rect x="40" y="110" width="90" height="34" rx="17" fill="#1e293b" stroke="#3b82f6" stroke-width="1.5" />
+    <text x="85" y="132" fill="#60a5fa" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">&lt;React /&gt;</text>
+    
+    <!-- Code pill top right -->
+    <rect x="270" y="90" width="96" height="34" rx="17" fill="#1e293b" stroke="#06b6d4" stroke-width="1.5" />
+    <text x="318" y="112" fill="#38bdf8" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">Node.js ⚡</text>
+
+    <!-- Experience pill bottom right -->
+    <rect x="260" y="270" width="115" height="36" rx="18" fill="#1e293b" stroke="#10b981" stroke-width="1.5" />
+    <text x="317" y="293" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="bold" text-anchor="middle">3+ Yrs Exp ★</text>
+  </g>
+</svg>

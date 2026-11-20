@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="100%" height="100%">
+  <defs>
+    <linearGradient id="realBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#064e3b" />
+      <stop offset="60%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#022c22" />
+    </linearGradient>
+    <linearGradient id="propCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="emeraldBtn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="380" rx="16" fill="url(#realBg)" />
+
+  <rect x="25" y="25" width="550" height="330" rx="10" fill="#090d16" stroke="#334155" stroke-width="1.5" />
+  
+  <!-- Window Controls -->
+  <circle cx="48" cy="45" r="5" fill="#ef4444" />
+  <circle cx="64" cy="45" r="5" fill="#f59e0b" />
+  <circle cx="80" cy="45" r="5" fill="#10b981" />
+  <rect x="120" y="38" width="220" height="15" rx="7" fill="#1e293b" />
+  <text x="230" y="49" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9" text-anchor="middle">estates.rizwandev.com/explore</text>
+
+  <!-- Filter Bar -->
+  <rect x="45" y="68" width="510" height="38" rx="6" fill="#1e293b" />
+  <text x="65" y="91" fill="#34d399" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">🏡 PrimeEstates</text>
+  <rect x="200" y="75" width="130" height="24" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1" />
+  <text x="210" y="91" fill="#cbd5e1" font-family="system-ui, sans-serif" font-size="9">🔍 Location, City...</text>
+  <rect x="440" y="75" width="100" height="24" rx="4" fill="url(#emeraldBtn)" />
+  <text x="490" y="91" fill="#ffffff" font-family="system-ui, sans-serif" font-size="9" font-weight="bold" text-anchor="middle">Filter Properties</text>
+
+  <!-- Map + Listing Split -->
+  <!-- Left: Property Card -->
+  <rect x="45" y="118" width="240" height="215" rx="8" fill="url(#propCard)" stroke="#334155" stroke-width="1" />
+  <rect x="55" y="128" width="220" height="110" rx="6" fill="#0f766e" opacity="0.3" />
+  <polygon points="165,145 220,200 110,200" fill="#10b981" opacity="0.5" />
+  <rect x="65" y="138" width="70" height="20" rx="4" fill="#0f172a" opacity="0.8" />
+  <text x="100" y="152" fill="#34d399" font-family="system-ui, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">FOR SALE</text>
+  <text x="58" y="260" fill="#f8fafc" font-family="system-ui, sans-serif" font-size="12" font-weight="bold">Modern Hillside Villa</text>
+  <text x="58" y="278" fill="#94a3b8" font-family="system-ui, sans-serif" font-size="9">📍 Islamabad, Sector F-7 · 5 Beds · 4 Baths</text>
+  <text x="58" y="302" fill="#34d399" font-family="system-ui, sans-serif" font-size="13" font-weight="bold">$450,000</text>
+  <rect x="195" y="288" width="80" height="24" rx="4" fill="url(#emeraldBtn)" />
+  <text x="235" y="304" fill="#ffffff" font-family="system-ui, sans-serif" font-size="8" font-weight="bold" text-anchor="middle">View Tour</text>
+
+  <!-- Right: Simulated Map View -->
+  <rect x="300" y="118" width="255" height="215" rx="8" fill="#0f172a" stroke="#334155" stroke-width="1" />
+  <!-- Map grid roads -->
+  <path d="M 300 170 H 555 M 300 240 H 555 M 380 118 V 333 M 470 118 V 333" stroke="#1e293b" stroke-width="6" />
+  <path d="M 300 170 H 555 M 300 240 H 555 M 380 118 V 333 M 470 118 V 333" stroke="#334155" stroke-width="2" />
+  <!-- Map Pins -->
+  <circle cx="380" cy="170" r="12" fill="#10b981" />
+  <circle cx="380" cy="170" r="5" fill="#ffffff" />
+  <rect x="350" y="135" width="60" height="18" rx="3" fill="#022c22" stroke="#10b981" stroke-width="1" />
+  <text x="380" y="147" fill="#34d399" font-family="system-ui, sans-serif" font-size="7" font-weight="bold" text-anchor="middle">$450k</text>
+
+  <circle cx="470" cy="240" r="10" fill="#3b82f6" />
+  <circle cx="470" cy="240" r="4" fill="#ffffff" />
+  <rect x="445" y="210" width="50" height="18" rx="3" fill="#1e1b4b" stroke="#3b82f6" stroke-width="1" />
+  <text x="470" y="222" fill="#93c5fd" font-family="system-ui, sans-serif" font-size="7" font-weight="bold" text-anchor="middle">$320k</text>
+</svg>

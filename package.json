@@ -1,0 +1,20 @@
+{
+  "name": "rizwan-ullah-portfolio",
+  "version": "1.0.0",
+  "description": "Professional modern portfolio website of Rizwan Ullah - Senior Full Stack Web Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "full-stack",
+    "react",
+    "nextjs",
+    "nodejs"
+  ],
+  "author": "Rizwan Ullah <rizwanullahork1@gmail.com>",
+  "license": "MIT"
+}
