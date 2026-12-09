@@ -125,10 +125,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // 7. Dynamic Typing Effect in Hero
   const roles = [
-    "Full Stack Web Developer",
-    "Modern React & Next.js Expert",
-    "Node.js & Backend Architect",
-    "High-Performance UI/UX Engineer"
+    "Full Stack MERN Developer",
+    "Applied AI & Gemini Builder",
+    "Computer Science Graduate",
+    "Frontend & REST API Engineer"
   ];
 
   let roleIndex = 0;
