@@ -1507,22 +1507,6 @@ button {
   display: inline-block;
 }
 
-.cert-verify-link {
-  display: inline-flex;
-  align-items: center;
-  gap: 5px;
-  margin-left: 10px;
-  font-size: 0.78rem;
-  font-weight: 600;
-  color: var(--text-secondary);
-  text-decoration: underline;
-  text-underline-offset: 2px;
-}
-
-.cert-verify-link:hover {
-  color: var(--accent-primary);
-}
-
 .interests-languages-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
